@@ -1,6 +1,6 @@
 Para poder observar el comportamiento de dichas clases, tenemos un bloque de código de ejemplo.  
 ***
-En este, creamos 2 productos, un Mouse y un Portátil, con su respectivo nombre, precio y cantidad.
+## En este, creamos 2 productos, un Mouse y un Portátil, con su respectivo nombre, precio y cantidad.
 const producto1 = new Producto("Laptop", 1200, 1);
 const producto2 = new Producto("Mouse", 20, 2);
 
